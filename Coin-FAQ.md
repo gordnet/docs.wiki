@@ -14,6 +14,10 @@
 
 ### What is a `Validation Set` or `ValSet`?
 
-### How do we ensure that Validators compete to create different `Valsets`?
+### How do we ensure that `Validators` compete to create different `Valsets`?
+
+### What is the reward mechanism for `Validators
 
 ### How are conflicting `Valsets` resolved?
+
+### What are the possible attack vectors?
